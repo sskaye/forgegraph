@@ -72,7 +72,7 @@ jobs:
       - uses: astral-sh/setup-uv@v10.3.3
         with:
           python-version: ${{ matrix.python }}
-      - uses: actions/setup-node@v7.1.0  # for Forgemark, in the catalog's comment round trip
+      - uses: actions/setup-node@v7.2.0  # for Forgemark, in the catalog's comment round trip
         with:
           node-version: "22"
       - run: uv sync --locked
